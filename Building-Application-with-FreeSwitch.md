@@ -24,7 +24,7 @@ Content-Type: auth/request
 Above, we can see freeswitch asking for authentication. We can send the auth using `auth` command:-
 
 ```
-auth t4aP9Nh1Q
+auth OV8PWDbiNM
 ```
 Type enter to send back the command freeswitch and it will reply:-
 
