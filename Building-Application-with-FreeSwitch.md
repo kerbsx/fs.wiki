@@ -32,3 +32,13 @@ Type enter to send back the command freeswitch and it will reply:-
 Content-Type: command/reply
 Reply-Text: +OK accepted
 ```
+For now we're not receiving any data from freeswitch yet. We have to tell it what kind of `event` we want to receive:-
+
+```
+event plain all
+```
+
+```
+Content-Type: command/reply
+Reply-Text: +OK event listener enabled plain
+```
