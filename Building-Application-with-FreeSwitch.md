@@ -37,8 +37,65 @@ For now we're not receiving any data from freeswitch yet. We have to tell it wha
 ```
 event plain all
 ```
+After typing above command and press <ENTER>, we will get the following reply:-
 
 ```
 Content-Type: command/reply
 Reply-Text: +OK event listener enabled plain
+```
+Not long after that, we'll start getting a stream of data from freeswitch.
+
+```
+Content-Length: 906
+Content-Type: text/event-plain
+
+Event-Name: HEARTBEAT
+Core-UUID: a0f207aa-b3f7-4766-8824-df447b04e4ac
+FreeSWITCH-Hostname: ip-172-30-1-238
+FreeSWITCH-Switchname: ip-172-30-1-238
+FreeSWITCH-IPv4: 172.30.1.238
+FreeSWITCH-IPv6: %3A%3A1
+Event-Date-Local: 2017-07-23%2007%3A16%3A36
+Event-Date-GMT: Sat,%2022%20Jul%202017%2022%3A16%3A36%20GMT
+Event-Date-Timestamp: 1500761796330684
+Event-Calling-File: switch_core.c
+Event-Calling-Function: send_heartbeat
+Event-Calling-Line-Number: 74
+Event-Sequence: 394502
+Event-Info: System%20Ready
+Up-Time: 0%20years,%203%20days,%2017%20hours,%2010%20minutes,%200%20seconds,%20165%20milliseconds,%20508%20microseconds
+FreeSWITCH-Version: 1.6.17-34-0fc0946~64bit
+Uptime-msec: 321000165
+Session-Count: 0
+Max-Sessions: 1000
+Session-Per-Sec: 30
+Session-Per-Sec-Last: 0
+Session-Per-Sec-Max: 3
+Session-Per-Sec-FiveMin: 0
+Session-Since-Startup: 972
+Session-Peak-Max: 2
+Session-Peak-FiveMin: 0
+Idle-CPU: 98.700000
+
+Content-Length: 562
+Content-Type: text/event-plain
+
+Event-Name: RE_SCHEDULE
+Core-UUID: a0f207aa-b3f7-4766-8824-df447b04e4ac
+FreeSWITCH-Hostname: ip-172-30-1-238
+FreeSWITCH-Switchname: ip-172-30-1-238
+FreeSWITCH-IPv4: 172.30.1.238
+FreeSWITCH-IPv6: %3A%3A1
+Event-Date-Local: 2017-07-23%2007%3A16%3A36
+Event-Date-GMT: Sat,%2022%20Jul%202017%2022%3A16%3A36%20GMT
+Event-Date-Timestamp: 1500761796350686
+Event-Calling-File: switch_scheduler.c
+Event-Calling-Function: switch_scheduler_execute
+Event-Calling-Line-Number: 71
+Event-Sequence: 394503
+Task-ID: 2
+Task-Desc: heartbeat
+Task-Group: core
+Task-Runtime: 1500761816
+...
 ```
