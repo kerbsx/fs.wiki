@@ -103,3 +103,6 @@ Task-Runtime: 1500761816
 ```
 
 ### Programmatic access
+While using telnet we managed to get the raw event data from freeswitch, not much we can do about it. There's no programmatic control we can impose so that we can manipulate the data in some way. For that, we need some sort of programming language, and we will use Python for that.
+
+As we can see above, we use telnet to initiate socket connection to port 8021 of the freeswitch server. We have to do the same thing with Python.
