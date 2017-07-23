@@ -8,6 +8,8 @@ There are 3 ways you can build application with Freeswitch:-
 Here we will use ESL to build freeswitch application.
 
 ## ESL Basic
+
+### Raw data using telnet
 For inbound socket, you just need to connect to freeswitch esl port (default 8021). Freeswitch use simple text protocol to send/receive data over the socket connection. This mean you can even use telnet to test the inbound socket:-
 
 telnet 127.0.0.1 8021
@@ -99,3 +101,5 @@ Task-Group: core
 Task-Runtime: 1500761816
 ...
 ```
+
+### Programmatic access
