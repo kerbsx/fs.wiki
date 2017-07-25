@@ -140,3 +140,6 @@ while connected:
 ```
 
 #### Using ESL lib
+Above, we use python `socket` module to connect to freeswitch ESL port. But this mean we have to manually parse all the response data to get event data that we want, and respond to it. It's definitely tedious but at least you know what happened underneath.
+
+Second method is to use the already built ESL library. Freeswitch provide it's own ESL lib and there's also alternative like greenswitch.
