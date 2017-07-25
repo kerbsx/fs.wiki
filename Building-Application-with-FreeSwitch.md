@@ -107,6 +107,8 @@ While using telnet we managed to get the raw event data from freeswitch, not muc
 
 As we can see above, we use telnet to initiate socket connection to port 8021 of the freeswitch server. We have to do the same thing with Python.
 
+#### Using socket and manual parsing
+
 ```
 sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 sock_file = sock.makefile()
@@ -136,3 +138,5 @@ while connected:
     else:
         buf += data
 ```
+
+#### Using ESL lib
