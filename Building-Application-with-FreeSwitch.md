@@ -106,3 +106,33 @@ Task-Runtime: 1500761816
 While using telnet we managed to get the raw event data from freeswitch, not much we can do about it. There's no programmatic control we can impose so that we can manipulate the data in some way. For that, we need some sort of programming language, and we will use Python for that.
 
 As we can see above, we use telnet to initiate socket connection to port 8021 of the freeswitch server. We have to do the same thing with Python.
+
+```
+sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+sock_file = sock.makefile()
+sock.connect(('127.0.0.1', 8021))
+connected = True
+password = 'OV8PWDbiNM'
+buf = ''
+while connected:
+    try:
+        data = sock_file.readline()
+    except Exception as e:
+        print(e)
+        connected = False
+        sock.close()
+        break
+    if data == '\n':
+        print(buf)
+        if buf.strip() == 'Content-Type: auth/request':
+            sock.send('auth {}\n\n'.format(password).encode('utf8'))
+            buf = ''
+            continue
+
+        if buf.split("\n")[1].strip() == 'Reply-Text: +OK accepted':
+            print("Ready to go !")
+            sock.send('event plain all\n\n'.encode('utf8'))
+        buf = ''
+    else:
+        buf += data
+```
