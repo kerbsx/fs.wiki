@@ -109,7 +109,7 @@ As we can see above, we use telnet to initiate socket connection to port 8021 of
 
 #### Using socket and manual parsing
 
-```
+```python
 sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 sock_file = sock.makefile()
 sock.connect(('127.0.0.1', 8021))
@@ -147,7 +147,7 @@ Second method is to use the already built ESL library. Freeswitch provide it's o
 ```
 pip install python-ESL
 ```
-```
+```python
 import time
 import ESL
 import json
