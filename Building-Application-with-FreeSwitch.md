@@ -138,6 +138,7 @@ while connected:
     else:
         buf += data
 ```
+[Expansion of this approach](Building-Application-with-FreeSwitch---Python-socket)
 
 #### Using ESL lib
 Above, we use python `socket` module to connect to freeswitch ESL port. But this mean we have to manually parse all the response data to get event data that we want, and respond to it. It's definitely tedious but at least you know what happened underneath.
