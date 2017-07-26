@@ -1,6 +1,6 @@
-So instead of using the ESL library that come with Freeswitch, let's try to implement our own using pure python. The ESL lib from freeswitch was implemented in C and generated as Python module using SWIG. Having pure Python implementation will make it easier to debug.
+So instead of using the ESL library that come with Freeswitch, let's try to implement our own using pure python. The ESL lib from freeswitch was implemented in C and generated as Python module using [SWIG](http://www.swig.org/). Having pure Python implementation will make it easier to debug.
 
-This is actually taken from greenswitch implementation, but without the gevent stuff and the event handler. Similar to Freeswitch ESL lib, let's leave the event handler to the application using this lib.
+This is actually taken from [greenswitch](https://github.com/EvoluxBR/greenswitch/blob/master/greenswitch/esl.py) implementation, but without the gevent stuff and the event handler. Similar to Freeswitch ESL lib, let's leave the event handler to the application using this lib.
 
 ```python
 import socket
