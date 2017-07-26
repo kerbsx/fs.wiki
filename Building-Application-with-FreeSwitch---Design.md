@@ -1,3 +1,3 @@
 In previous write up, we already explored how to implement ESL application using Python either by implementing the socket application directly or using the ESL library that come with Freeswitch. Either way, this is still low level and will be tedious to implement for real application.
 
-This bring the need to design more high level API in how we can interact with Freeswitch to manipulate incoming and outgoing call. [Switchy internals][http://switchy.readthedocs.io/en/latest/usage.html] docs has some good insight on how to design your ESL implementation.
+This bring the need to design more high level API in how we can interact with Freeswitch to manipulate incoming and outgoing call. [Switchy internals](http://switchy.readthedocs.io/en/latest/usage.html) docs has some good insight on how to design your ESL implementation.
