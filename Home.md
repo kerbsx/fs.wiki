@@ -1,1 +1,1 @@
-Welcome to the fs wiki!
+My notes on learning to build voice based application using FreeSwitch.
